@@ -1,0 +1,9 @@
+CONTROLS:
+1 - Melee weapon
+2 - Pistol
+3 - Rifle
+
+LMB - Shoot
+RMB - Aim
+
+ESC - GO BACK TO MAIN MENU/CLOSE THE GAME
